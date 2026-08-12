@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "790619362736",
+    "project_id": "rajanclub-47c3a",
+    "storage_bucket": "rajanclub-47c3a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:790619362736:android:3b6e530d7ea5a0a25d7275",
+        "android_client_info": {
+          "package_name": "com.rajanclub.online"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCGI3eIzfp-RsIqpq6r926ShmEaKj2efc0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

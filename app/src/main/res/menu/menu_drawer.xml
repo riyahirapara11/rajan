@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:showIn="navigation_view">
+
+    <item
+        android:title="@string/dashboard"
+        android:id="@+id/home"
+        android:orderInCategory="0"
+        android:icon="@drawable/baseline_home_24"/>
+
+    <item android:title="@string/my_profile"
+        android:id="@+id/seeFullProfile"
+        android:icon="@drawable/baseline_manage_accounts_24"
+        android:visible="false"
+        android:orderInCategory="1"/>
+
+    <item android:title="@string/coins_withdraw"
+        android:id="@+id/withdrawPoints"
+        android:visible="false"
+        android:icon="@drawable/baseline_account_balance_wallet_24"/>
+    <item android:title="@string/my_wallet"
+        android:id="@+id/walletStatement"
+        android:visible="false"
+        android:icon="@drawable/baseline_attach_money_24"/>
+    <item android:title="@string/win_his"
+        android:id="@+id/winHistory"
+        android:icon="@drawable/baseline_history_24"
+        android:visible="false"
+        android:orderInCategory="2"/>
+    <item android:title="@string/bid_his"
+        android:id="@+id/bidHistory"
+        android:icon="@drawable/baseline_history_24"
+        android:visible="false"
+        android:orderInCategory="3"/>
+
+    <item android:title="@string/bank_account"
+        android:id="@+id/manageBank"
+        android:icon="@drawable/baseline_account_balance_24"/>
+    <item android:title="@string/paytm"
+        android:id="@+id/managePaytm"
+        android:icon="@drawable/paytm"/>
+    <item android:title="@string/google_pay"
+        android:id="@+id/manageGooglePay"
+        android:icon="@drawable/google_pay"/>
+    <item android:title="@string/phonepe"
+        android:id="@+id/managePhonePe"
+        android:icon="@drawable/point_phonepe"/>
+
+    <item android:title="@string/rates"
+        android:id="@+id/game_values"
+        android:icon="@drawable/baseline_videogame_asset_24"
+        android:orderInCategory="4"
+        android:visible="false"/>
+    <item android:title="@string/how_use"
+        android:id="@+id/how_to_learn"
+        android:icon="@drawable/baseline_play_circle_24"
+        android:orderInCategory="5"
+        android:visible="false"/>
+    <item android:title="@string/contact_uss"
+        android:id="@+id/contactUs"
+        android:icon="@drawable/baseline_call_24"
+        android:visible="false"
+        android:orderInCategory="6"/>
+    <item android:title="@string/share"
+        android:id="@+id/shareWithFriends"
+        android:icon="@drawable/baseline_share_24"
+        android:orderInCategory="7"/>
+    <item android:title="@string/change_pass"
+        android:id="@+id/changePassword"
+        android:icon="@drawable/baseline_password_24"
+        android:orderInCategory="9"
+        android:visible="false"/>
+    <item android:title="@string/language"
+        android:id="@+id/language"
+        android:icon="@drawable/ic_web"
+        android:orderInCategory="9"/>
+    <item android:title="@string/signout"
+        android:id="@+id/logout"
+        android:icon="@drawable/baseline_logout_24"
+        android:orderInCategory="10"/>
+
+</menu>
